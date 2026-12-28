@@ -21,7 +21,7 @@ A short description of the problem.
 
 ## Environment
 
-- Package and version (for example `ARC-SYNC Desktop_0.1.0_x64-setup.exe`, v0.1.0-preview.1):
+- Package and version (for example `ARC-SYNC Desktop_0.1.0_x64-setup.exe`, v0.1.0-preview.2):
 - Operating system and version:
 - Architecture:
 

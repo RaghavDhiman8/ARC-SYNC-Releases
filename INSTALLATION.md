@@ -1,6 +1,6 @@
 # ARC-SYNC Desktop — Installation Guide
 
-Version **0.1.0** (pre-release **v0.1.0-preview.1**).
+Version **0.1.0** (pre-release **v0.1.0-preview.2**).
 
 These are **experimental preview builds**. They are unsigned.
 

@@ -2,7 +2,7 @@
 
 ## Status of preview builds
 
-The current pre-release packages (v0.1.0-preview.1) are **unsigned development
+The current pre-release packages (v0.1.0-preview.2) are **unsigned development
 builds**.
 
 - They do not have Windows Authenticode signatures.

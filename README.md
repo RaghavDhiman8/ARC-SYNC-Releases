@@ -20,14 +20,14 @@ application source code is private and is not published here.
 
 Get the latest packages from the
 [Releases page](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases).
-The current pre-release is **v0.1.0-preview.1**.
+The current pre-release is **v0.1.0-preview.2**.
 
 ## Windows (x86_64)
 
 | Package | File | Size |
 |---|---|---|
-| Installer (NSIS, recommended) | [ARC-SYNC.Desktop_0.1.0_x64-setup.exe](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.1/ARC-SYNC.Desktop_0.1.0_x64-setup.exe) | 11.9 MiB |
-| MSI package | [ARC-SYNC.Desktop_0.1.0_x64_en-US.msi](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.1/ARC-SYNC.Desktop_0.1.0_x64_en-US.msi) | 14.1 MiB |
+| Installer (NSIS, recommended) | [ARC-SYNC.Desktop_0.1.0_x64-setup.exe](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.2/ARC-SYNC.Desktop_0.1.0_x64-setup.exe) | 11.9 MiB |
+| MSI package | [ARC-SYNC.Desktop_0.1.0_x64_en-US.msi](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.2/ARC-SYNC.Desktop_0.1.0_x64_en-US.msi) | 14.1 MiB |
 
 Install: run the `.exe` installer and follow the wizard. See
 [INSTALLATION.md](INSTALLATION.md#windows).
@@ -36,10 +36,10 @@ Install: run the `.exe` installer and follow the wizard. See
 
 | Package | File | Size |
 |---|---|---|
-| DEB (Debian, Ubuntu) | [ARC-SYNC.Desktop_0.1.0_amd64.deb](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.1/ARC-SYNC.Desktop_0.1.0_amd64.deb) | 14.6 MiB |
-| RPM (Fedora, openSUSE) | [ARC-SYNC.Desktop-0.1.0-1.x86_64.rpm](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.1/ARC-SYNC.Desktop-0.1.0-1.x86_64.rpm) | 14.6 MiB |
-| AppImage (any distribution) | [ARC-SYNC.Desktop_0.1.0_amd64.AppImage](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.1/ARC-SYNC.Desktop_0.1.0_amd64.AppImage) | 88.7 MiB |
-| Pacman tarball (Arch) | [ARC-SYNC.Desktop_0.1.0_x86_64.tar.gz](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.1/ARC-SYNC.Desktop_0.1.0_x86_64.tar.gz) | 14.6 MiB |
+| DEB (Debian, Ubuntu) | [ARC-SYNC.Desktop_0.1.0_amd64.deb](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.2/ARC-SYNC.Desktop_0.1.0_amd64.deb) | 14.6 MiB |
+| RPM (Fedora, openSUSE) | [ARC-SYNC.Desktop-0.1.0-1.x86_64.rpm](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.2/ARC-SYNC.Desktop-0.1.0-1.x86_64.rpm) | 14.6 MiB |
+| AppImage (any distribution) | [ARC-SYNC.Desktop_0.1.0_amd64.AppImage](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.2/ARC-SYNC.Desktop_0.1.0_amd64.AppImage) | 88.8 MiB |
+| Pacman tarball (Arch) | [ARC-SYNC.Desktop_0.1.0_x86_64.tar.gz](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.2/ARC-SYNC.Desktop_0.1.0_x86_64.tar.gz) | 14.6 MiB |
 
 Install instructions: [INSTALLATION.md](INSTALLATION.md#linux).
 
@@ -47,8 +47,8 @@ Install instructions: [INSTALLATION.md](INSTALLATION.md#linux).
 
 | Architecture | Package | File | Size |
 |---|---|---|---|
-| Apple Silicon (arm64) | DMG | [ARC-SYNC.Desktop_0.1.0_aarch64.dmg](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.1/ARC-SYNC.Desktop_0.1.0_aarch64.dmg) | 13.1 MiB |
-| Intel (x86_64) | DMG | [ARC-SYNC.Desktop_0.1.0_x64.dmg](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.1/ARC-SYNC.Desktop_0.1.0_x64.dmg) | 13.9 MiB |
+| Apple Silicon (arm64) | DMG | [ARC-SYNC.Desktop_0.1.0_aarch64.dmg](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.2/ARC-SYNC.Desktop_0.1.0_aarch64.dmg) | 13.1 MiB |
+| Intel (x86_64) | DMG | [ARC-SYNC.Desktop_0.1.0_x64.dmg](https://github.com/RaghavDhiman8/ARC-SYNC-Releases/releases/download/v0.1.0-preview.2/ARC-SYNC.Desktop_0.1.0_x64.dmg) | 13.9 MiB |
 
 These DMGs are **unsigned development builds** and are not notarized. Do not
 bypass Gatekeeper. See [INSTALLATION.md](INSTALLATION.md#macos).

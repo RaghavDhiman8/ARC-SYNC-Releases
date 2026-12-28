@@ -1,9 +1,17 @@
-# ARC-SYNC Desktop v0.1.0-preview.1 — EXPERIMENTAL PREVIEW
+# ARC-SYNC Desktop v0.1.0-preview.2 — EXPERIMENTAL PREVIEW
 
-First public pre-release of ARC-SYNC Desktop (version 0.1.0).
+Second public pre-release of ARC-SYNC Desktop (version 0.1.0).
 
 > These are unsigned development packages. They are for evaluation only and are
 > not production-ready.
+
+## Changes since v0.1.0-preview.1
+
+- The macOS Apple Silicon (arm64) DMG is now published, together with the Intel
+  (x86_64) DMG.
+- All eight platform packages are covered by `SHA256SUMS.txt`, using the exact
+  published asset names.
+- Platform packages were rebuilt from the current source tree.
 
 ## Highlights
 
@@ -20,7 +28,7 @@ First public pre-release of ARC-SYNC Desktop (version 0.1.0).
 - Linux x86_64: DEB, RPM, AppImage, Pacman tarball.
 - Windows x86_64: NSIS installer (.exe) and MSI.
 - macOS Apple Silicon (arm64): DMG.
-- macOS Intel (x86_64): DMG when the build is available.
+- macOS Intel (x86_64): DMG.
 
 ## Signing status
 

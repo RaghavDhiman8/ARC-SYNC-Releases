@@ -1,0 +1,39 @@
+name: Sync Public Release Metadata
+
+# Maintainer utility: updates the release notes body and SHA256SUMS.txt asset of
+# an existing release in the PUBLIC distribution repository from the files
+# committed here. It never builds packages and never touches releases for other
+# tags.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Existing public release tag to update (for example v0.1.0-preview.2)'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update release notes and checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          test -f RELEASE_NOTES.md
+          test -f SHA256SUMS.txt
+          gh release edit "$TAG" \
+            --repo "${{ github.repository }}" \
+            --notes-file RELEASE_NOTES.md
+          gh release delete-asset "$TAG" SHA256SUMS.txt \
+            --repo "${{ github.repository }}" -y
+          gh release upload "$TAG" SHA256SUMS.txt \
+            --repo "${{ github.repository }}"
+          gh release view "$TAG" --repo "${{ github.repository }}" \
+            --json name,tagName,isPrerelease,assets
